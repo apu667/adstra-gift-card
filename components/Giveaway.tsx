@@ -1,12 +1,15 @@
+import Link from "next/link";
 import React from "react";
 
 const Giveaway = () => {
+  const giveawayLink = "https://www.effectivegatecpm.com/wvha3ye6bx?key=d8ea81ea03dd149142bf1d99641872bb";
+
   return (
-    <section className="min-h-screen  from-gray-50 to-gray-200 py-12 px-6 flex justify-center">
+    <section className="min-h-screen from-gray-50 to-gray-200 py-12 px-6 flex justify-center">
       <div className="max-w-4xl w-full bg-white rounded-3xl shadow-2xl p-8 md:p-12 space-y-10">
 
-        {/* Header */}
-        <div className="text-center space-y-4">
+        {/* Header - clickable */}
+        <Link href={giveawayLink} target="_blank" className="block text-center space-y-4 cursor-pointer">
           <h1 className="text-3xl md:text-5xl font-bold text-gray-800">
             Monthly $50 Amazon Gift Card Giveaway 🎁
           </h1>
@@ -17,10 +20,10 @@ const Giveaway = () => {
           <p className="text-green-600 font-semibold">
             100% Free to Enter – No Purchase Required!
           </p>
-        </div>
+        </Link>
 
-        {/* How to Enter */}
-        <div className="space-y-4">
+        {/* How to Enter - clickable */}
+        <Link href={giveawayLink} target="_blank" className="block space-y-4 cursor-pointer">
           <h2 className="text-2xl font-bold text-gray-800">How to Enter</h2>
           <ul className="list-disc list-inside text-gray-600 space-y-2">
             <li>Follow our page on Facebook, Instagram, or X (Twitter).</li>
@@ -28,10 +31,10 @@ const Giveaway = () => {
             <li>Comment and tag friends who would love to join.</li>
             <li>Sharing is optional but appreciated.</li>
           </ul>
-        </div>
+        </Link>
 
-        {/* Terms */}
-        <div className="space-y-4">
+        {/* Terms - clickable */}
+        <Link href={giveawayLink} target="_blank" className="block space-y-4 cursor-pointer">
           <h2 className="text-2xl font-bold text-gray-800">Terms & Conditions</h2>
           <ul className="list-disc list-inside text-gray-600 space-y-2">
             <li>Open to legal residents of the United States.</li>
@@ -39,10 +42,10 @@ const Giveaway = () => {
             <li>This promotion is not sponsored or endorsed by Meta.</li>
             <li>Giveaway ends January 26, 2026 at 11:59:59 p.m. ET.</li>
           </ul>
-        </div>
+        </Link>
 
-        {/* Prize Section */}
-        <div className="space-y-4">
+        {/* Prize Section - clickable */}
+        <Link href={giveawayLink} target="_blank" className="block space-y-4 cursor-pointer">
           <h2 className="text-2xl font-bold text-gray-800">Prize & Winner Selection</h2>
           <div className="bg-gray-100 rounded-xl p-6 text-gray-700 space-y-3">
             <p>
@@ -60,19 +63,27 @@ const Giveaway = () => {
               Individuals may win only one prize within any 30-day period.
             </p>
           </div>
-        </div>
+        </Link>
 
         {/* CTA Button */}
         <div className="text-center pt-6">
-          <button className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-10 py-4 rounded-xl transition-all duration-300 shadow-md hover:shadow-xl hover:scale-105">
-            Join Giveaway Now
-          </button>
+          <Link
+            href={giveawayLink}
+            target="_blank"
+            className="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-10 py-4 rounded-xl transition-all duration-300 shadow-md hover:shadow-xl hover:scale-105"
+          >
+            <button>Join Giveaway Now</button>
+          </Link>
         </div>
 
-        {/* Disclaimer */}
-        <p className="text-sm text-gray-400 text-center pt-4">
+        {/* Disclaimer - clickable */}
+        <Link
+          href={giveawayLink}
+          target="_blank"
+          className="block text-sm text-gray-400 text-center pt-4 cursor-pointer"
+        >
           * Amazon is a registered trademark of Amazon.com, Inc. This giveaway is not affiliated with or endorsed by Amazon.
-        </p>
+        </Link>
 
       </div>
     </section>
